@@ -37,9 +37,9 @@
   var frontIdx = 0;      // indeks <img> yang sedang tampil
   var toastTimer = null;
 
-  var img = function (n) { return 'images/gambar' + n + '.jpg'; };
-  var vidSrc = function (n) { return 'video/video' + n + '.mp4'; };
-  var audSrc = function (n) { return 'audio/audio' + n + '.mp3'; };
+  var img = function (n) { return 'gambar' + n + '.jpg'; };
+  var vidSrc = function (n) { return 'video' + n + '.mp4'; };
+  var audSrc = function (n) { return 'audio' + n + '.mp3'; };
 
   /* ---------- Muat awal ---------- */
   for (var i = 1; i <= TOTAL; i++) { (new Image()).src = img(i); }
