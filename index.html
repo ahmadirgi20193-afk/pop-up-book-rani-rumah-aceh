@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Petualangan Rani Mengenal Rumoh Aceh</title>
+  <meta name="description" content="Buku pop-up digital interaktif untuk siswa SD: Yuk, Mengenal Keunikan Rumoh Adat dan Budaya Aceh!">
+  <meta name="theme-color" content="#3f0a14">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="app" id="app">
+
+    <header class="head">
+      <div class="brand" aria-hidden="true">
+        <span class="brand-mark"></span>
+        <span class="brand-text">Petualangan Rani<br>Mengenal Rumoh Aceh</span>
+      </div>
+      <h1 class="page-title" id="pageTitle" aria-live="polite">Sampul Depan</h1>
+      <div class="counter" id="counter" aria-label="Nomor halaman">1/12</div>
+      <div class="progress" aria-hidden="true"><i id="progressBar"></i></div>
+    </header>
+
+    <button class="nav nav-prev" id="btnPrev" type="button" aria-label="Halaman sebelumnya" title="Halaman sebelumnya (←)">
+      <span class="glyph">&#9664;&#xFE0E;</span><span class="cap">Kembali</span>
+    </button>
+
+    <div class="stage-wrap">
+      <div class="stage" id="stage" aria-label="Buku pop-up Rumoh Aceh">
+        <img class="still on" id="stillA" alt="" draggable="false">
+        <img class="still" id="stillB" alt="" draggable="false">
+        <video id="vid" playsinline preload="auto" disablepictureinpicture></video>
+
+        <div class="hint" id="hint">Ketuk untuk membuka buku</div>
+        <button class="skip" id="btnSkip" type="button" aria-label="Lewati animasi">Lewati &#9193;&#xFE0E;</button>
+        <div class="toast" id="toast" role="status" aria-live="polite"></div>
+      </div>
+      <p class="rotate-tip">Putar HP ke posisi mendatar agar buku tampil lebih besar.</p>
+    </div>
+
+    <button class="nav nav-next" id="btnNext" type="button" aria-label="Buka buku" title="Lanjut (→)">
+      <span class="glyph" id="nextGlyph">&#9654;&#xFE0E;</span><span class="cap" id="nextCap">Buka</span>
+    </button>
+
+    <footer class="tools">
+      <button class="pill" id="btnListen" type="button" title="Dengarkan narasi lagi (R)">
+        <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path fill="currentColor" d="M4 9v6h4l5 4V5L8 9H4zm12.5 3a4.5 4.5 0 0 0-2.5-4v8a4.5 4.5 0 0 0 2.5-4zM14 3.2v2.1a7 7 0 0 1 0 13.4v2.1a9 9 0 0 0 0-17.6z"/></svg>
+        <span>Dengarkan Lagi</span>
+      </button>
+      <button class="round" id="btnSound" type="button" aria-pressed="true" aria-label="Matikan suara" title="Suara (M)">
+        <svg class="ic-on" viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><path fill="currentColor" d="M3 9v6h4l5 4V5L7 9H3zm13.5 3A4.5 4.5 0 0 0 14 8v8a4.5 4.5 0 0 0 2.5-4z"/></svg>
+        <svg class="ic-off" viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><path fill="currentColor" d="M3 9v6h4l5 4V5L7 9H3zm12.6 3 2.7-2.7-1.4-1.4-2.7 2.7-2.7-2.7-1.4 1.4 2.7 2.7-2.7 2.7 1.4 1.4 2.7-2.7 2.7 2.7 1.4-1.4z"/></svg>
+      </button>
+      <button class="round" id="btnFull" type="button" aria-label="Layar penuh" title="Layar penuh (F)">
+        <svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><path fill="currentColor" d="M4 4h6v2H6v4H4V4zm10 0h6v6h-2V6h-4V4zM4 14h2v4h4v2H4v-6zm14 0h2v6h-6v-2h4v-4z"/></svg>
+      </button>
+    </footer>
+  </div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
